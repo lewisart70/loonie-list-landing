@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data &amp; Credits — Loonie List</title>
+    <style>
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --deep-rose: #D52B1E;
+            --deep-rose-dark: #A81F14;
+            --rose-light: #FDE9E7;
+            --blush: #FBFAF8;
+            --cream: #FFFAF6;
+            --warm-gray: #565452;
+            --text-dark: #241F1E;
+            --white: #FFFFFF;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            color: var(--text-dark);
+            line-height: 1.7;
+            background: var(--cream);
+        }
+
+        a { color: var(--deep-rose); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+
+        /* Nav */
+        nav {
+            position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+            background: var(--white);
+            box-shadow: 0 1px 8px rgba(0,0,0,0.06);
+            padding: 0 24px;
+        }
+        .nav-inner {
+            max-width: 1120px; margin: 0 auto;
+            display: flex; align-items: center; justify-content: space-between;
+            height: 64px;
+        }
+        .logo { font-size: 1.4rem; font-weight: 700; color: var(--deep-rose); letter-spacing: -0.02em; }
+        .logo span { color: var(--text-dark); }
+
+        /* Page header */
+        .page-header {
+            padding: 120px 24px 48px;
+            background: linear-gradient(170deg, var(--blush) 0%, var(--cream) 100%);
+            text-align: center;
+        }
+        .page-header h1 { font-size: 2.2rem; font-weight: 800; color: var(--text-dark); margin-bottom: 8px; }
+        .page-header p { color: var(--warm-gray); font-size: 0.95rem; }
+
+        /* Content */
+        .content {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 56px 24px 80px;
+        }
+
+        h2 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin: 40px 0 10px;
+            padding-bottom: 6px;
+            border-bottom: 2px solid var(--rose-light);
+        }
+
+        h2:first-of-type { margin-top: 0; }
+
+        p { margin-bottom: 14px; color: var(--warm-gray); font-size: 0.97rem; }
+
+        ul {
+            margin: 0 0 14px 20px;
+            color: var(--warm-gray);
+            font-size: 0.97rem;
+        }
+        ul li { margin-bottom: 6px; }
+
+        .highlight-box {
+            background: var(--blush);
+            border-left: 4px solid var(--deep-rose);
+            border-radius: 0 8px 8px 0;
+            padding: 16px 20px;
+            margin-bottom: 14px;
+            font-size: 0.95rem;
+            color: var(--warm-gray);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--text-dark);
+            color: rgba(255,255,255,0.7);
+            padding: 48px 24px;
+        }
+        .footer-inner {
+            max-width: 1120px; margin: 0 auto;
+            display: flex; align-items: center; justify-content: space-between;
+            flex-wrap: wrap; gap: 16px;
+        }
+        .footer-logo { font-size: 1.2rem; font-weight: 700; color: var(--white); }
+        .footer-logo span { color: var(--rose-light); }
+        footer a { color: var(--rose-light); }
+        footer a:hover { color: var(--white); }
+        .footer-links { display: flex; gap: 24px; list-style: none; font-size: 0.9rem; }
+        .footer-copy {
+            max-width: 1120px; margin: 32px auto 0;
+            padding-top: 24px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            text-align: center; font-size: 0.82rem;
+        }
+
+        @media (max-width: 768px) {
+            .page-header h1 { font-size: 1.7rem; }
+            .footer-inner { flex-direction: column; text-align: center; }
+            .footer-links { flex-direction: column; gap: 12px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-inner">
+            <a href="index.html" class="logo">Loonie<span>List</span></a>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <h1>Data &amp; Credits</h1>
+        <p>Last updated: November 30, 2026</p>
+    </div>
+
+    <div class="content">
+
+        <div class="highlight-box">
+            Many Loonie List listings are built from open data. This page credits those sources and explains how you can use the data too.
+        </div>
+
+        <h2>OpenStreetMap</h2>
+        <p>Contains information from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, which is made available here under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License (ODbL)</a>. &copy; OpenStreetMap contributors.</p>
+        <p>These listings cover shops in Manitoba, Saskatchewan, New Brunswick, Nova Scotia, Prince Edward Island, and Newfoundland and Labrador. We selected shops with a website, removed chains and entries that did not fit the directory, assigned our own categories, and where a town was missing, used the nearest town recorded in OpenStreetMap.</p>
+
+        <h2>Download the data</h2>
+        <p><a href="loonielist-openstreetmap-shops.csv" download>Download our OpenStreetMap-based listings (CSV)</a>. It is free, needs no account, and is released under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License (ODbL) 1.0</a>. If you use it, credit OpenStreetMap and share any adapted database under the same licence.</p>
+
+        <h2>Statistics Canada</h2>
+        <p>Contains information licensed under the <a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence &ndash; Canada</a>. Source: Statistics Canada, Open Database of Businesses. Statistics Canada does not endorse Loonie List.</p>
+
+        <h2>Corrections</h2>
+        <p>Spotted a closed shop or a wrong detail? Email <a href="mailto:hello@loonielist.app">hello@loonielist.app</a>. You can also <a href="https://www.openstreetmap.org/fixthemap">fix the map at OpenStreetMap</a> so everyone benefits.</p>
+
+    </div>
+
+    <footer>
+        <div class="footer-inner">
+            <div>
+                <div class="footer-logo">Loonie<span>List</span></div>
+                <p style="margin-top: 4px; font-size: 0.85rem;">Supporting small Canadian businesses, organized by category.</p>
+            </div>
+            <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="privacy.html">Privacy Policy</a></li>
+                <li><a href="terms.html">Terms of Service</a></li>
+                <li><a href="data.html">Data &amp; Credits</a></li>
+                <li><a href="mailto:hello@loonielist.app">hello@loonielist.app</a></li>
+            </ul>
+        </div>
+        <div class="footer-copy">
+            &copy; 2026 Loonie List by FlyFinder. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
